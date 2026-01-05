@@ -1,0 +1,87 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins;
+    background: linear-gradient(90deg, #6439FF, #00CCDD);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.container {
+    text-align: center;
+    width: 100%;
+    padding: 1.2rem;
+}
+
+
+h1 {
+    color: #fff;
+    margin-bottom:20px ;
+    font-size: 2rem;
+}
+
+
+.board {
+    display: flex;
+    justify-content:  space-around;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px;
+
+}
+
+.list {
+    background: linear-gradient(100deg, #6439FF, #00CCDD);
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.5);
+    width: 30%;
+    min-height: 400px;
+}
+
+.list h2 {
+    color: #eee;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.card {
+    background: linear-gradient(135deg, #6439FF, #00CCDD);
+    color: whitesmoke;
+    padding: 1rem;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    cursor: grab;
+    transition: all 0.2s
+}
+
+.card:active {
+    cursor: grabbing;
+    transform: scale(1.05);
+}
+.list:hover {
+    background: linear-gradient(45deg, #6439FF, #00CCDD);
+}
+
+@media (max-width:768px) {
+    .board{
+        flex-direction: column;
+        align-items: center;
+    }
+    .list {
+        width: 80%;
+        margin-bottom: 20px ;
+    }
+}
